@@ -1,0 +1,6 @@
+{
+  "name": "MediClinic",
+  "description": "Clinic and Practice Management System incorporating Patient Records, Appointments, Pharmacy inventory and Billing Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
